@@ -144,3 +144,13 @@ npm run dev
 
 **M‑tech‑cmd**
 Full‑Stack Developer | AI SaaS • PERN Stack • Cloud Deployment
+
+
+![image alt](https://github.com/M-tech-cmd/PeerVid/blob/1936bf5f895ec27268dd2c9150c2b721e28d9d2b/client/src/assets/img/preset1.png)
+![image alt](https://github.com/M-tech-cmd/PeerVid/blob/1936bf5f895ec27268dd2c9150c2b721e28d9d2b/client/src/assets/img/preset2.png)
+![image alt](https://github.com/M-tech-cmd/PeerVid/blob/1936bf5f895ec27268dd2c9150c2b721e28d9d2b/client/src/assets/img/preset3.png)
+![image alt](https://github.com/M-tech-cmd/PeerVid/blob/1936bf5f895ec27268dd2c9150c2b721e28d9d2b/client/src/assets/img/preset4.png)
+![image alt](https://github.com/M-tech-cmd/PeerVid/blob/1936bf5f895ec27268dd2c9150c2b721e28d9d2b/client/src/assets/img/preset5.png)
+![image alt](https://github.com/M-tech-cmd/PeerVid/blob/1936bf5f895ec27268dd2c9150c2b721e28d9d2b/client/src/assets/img/preset6.png)
+![image alt](https://github.com/M-tech-cmd/PeerVid/blob/1936bf5f895ec27268dd2c9150c2b721e28d9d2b/client/src/assets/img/preset7.png)
+
