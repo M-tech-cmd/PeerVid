@@ -1,7 +1,5 @@
 # PeerVid — AI‑Powered UGC Video Ads Generator 🚀
 
-**PeerVid** is a full‑stack AI SaaS application that generates high‑converting **UGC-style short video and image ads** using the **PERN stack** and **Google Gemini API**.
-
 Built as a real‑world, production‑ready SaaS, PeerVid enables creators, marketers, and startups to quickly generate ad creatives, manage users with authentication and billing, and deploy at scale on a VPS.
 
 ---
